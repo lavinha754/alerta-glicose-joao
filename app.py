@@ -1,4 +1,5 @@
 from flask import Flask, jsonify
+import os
 
 app = Flask(_name_)
 
@@ -15,7 +16,6 @@ def health():
     })
 
 if _name_ == "_main_":
-    import os
     app.run(
         host="0.0.0.0",
         port=int(os.environ.get("PORT", 10000))
